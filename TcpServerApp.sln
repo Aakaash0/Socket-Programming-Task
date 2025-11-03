@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpServerApp", "TcpServerApp\TcpServerApp.csproj", "{FD85A639-6DA8-49D0-AA4A-3E17AF1C7065}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TcpClientApp", "TcpClientApp\TcpClientApp.csproj", "{34C5E137-15F3-4100-9FBF-53204B5CEEA0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD85A639-6DA8-49D0-AA4A-3E17AF1C7065}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD85A639-6DA8-49D0-AA4A-3E17AF1C7065}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD85A639-6DA8-49D0-AA4A-3E17AF1C7065}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD85A639-6DA8-49D0-AA4A-3E17AF1C7065}.Release|Any CPU.Build.0 = Release|Any CPU
+		{34C5E137-15F3-4100-9FBF-53204B5CEEA0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34C5E137-15F3-4100-9FBF-53204B5CEEA0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34C5E137-15F3-4100-9FBF-53204B5CEEA0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34C5E137-15F3-4100-9FBF-53204B5CEEA0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E9AB9EDB-42CB-441E-BD39-D22E0EAE799F}
+	EndGlobalSection
+EndGlobal

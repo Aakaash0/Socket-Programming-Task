@@ -1,0 +1,14 @@
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\bin\Debug\net8.0\TcpServerApp.exe
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\bin\Debug\net8.0\TcpServerApp.dll
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.AssemblyInfoInputs.cache
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.AssemblyInfo.cs
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.csproj.CoreCompileInputs.cache
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.dll
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\refint\TcpServerApp.dll
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.pdb
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\bin\Debug\net8.0\TcpServerApp.deps.json
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\bin\Debug\net8.0\TcpServerApp.runtimeconfig.json
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\bin\Debug\net8.0\TcpServerApp.pdb
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\TcpServerApp.genruntimeconfig.cache
+C:\Users\ac114929\source\repos\TcpServerApp\TcpServerApp\obj\Debug\net8.0\ref\TcpServerApp.dll
